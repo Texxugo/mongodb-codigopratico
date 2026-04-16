@@ -4,23 +4,23 @@ async function criarUsuarios() {
   try {
     const usuarios = await Usuario.insertMany([
       {
-        nome: 'Luis Felipe',
+        nome: 'Gustavo Freitas',
         idade: 25,
-        email: 'luis@email.com',
-        cargo: 'Desenvolvedor',
-        hobbies: ['Programar', 'Jogar']
+        email: 'gustavo.freitas@outlook.com',
+        cargo: 'Analista Administrativo ',
+        hobbies: ['Estudar', 'Dormir']
       },
       {
         nome: 'Maria Silva',
         idade: 30,
-        email: 'maria@email.com',
+        email: 'maria.silva@gmail.com',
         cargo: 'Analista',
         hobbies: ['Ler', 'Correr']
       },
       {
         nome: 'Joao Souza',
         idade: 22,
-        email: 'joao@email.com',
+        email: 'joao.sz@hotmail.com',
         cargo: 'Estagiario',
         hobbies: ['Estudar']
       }
